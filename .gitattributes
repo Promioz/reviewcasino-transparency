@@ -1,0 +1,6 @@
+# Keep the published files byte-exact: a clone with core.autocrlf must not turn them into CRLF,
+# or the daily stamps (which commit to the exact bytes) would no longer match.
+heads/* -text
+head.json -text
+ots/* -text
+journal.jsonl -text

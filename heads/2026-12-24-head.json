@@ -1,0 +1,13 @@
+{
+  "seq": 86,
+  "rowHash": "90457ce0b3d54a87ce40dc733530bf77e924c6fbd32710f4d03490d9d714ab60",
+  "count": 86,
+  "genesis": "a3b43268cf2a469ac9e82b28d10109299ecf318456ab30e23ddb3219da47ecfc",
+  "exportedAt": "2026-12-24T11:54:16.899Z",
+  "atomLog": {
+    "root": "d7df1d0d60e9989377740ef947c836fac08464826bee29d6025fa164f9434ccb",
+    "seq": 0,
+    "weightsVersion": 4,
+    "algoHash": "e84d14fd43e51f4b053b62b577e2ea80ec7de3aeb0abc62a42417378d45d4602"
+  }
+}
